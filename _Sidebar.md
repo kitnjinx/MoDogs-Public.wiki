@@ -17,4 +17,4 @@ Miscellaneous
 * [Patchouli](https://github.com/kitnjinx/MoDogs-Public/wiki/Patchouli)
 * [JEI](https://github.com/kitnjinx/MoDogs-Public/wiki/Just-Enough-Items-(JEI))
 
-Advancements
+[Advancements](https://github.com/kitnjinx/MoDogs-Public/wiki/Advancements)
