@@ -6,8 +6,8 @@ Items
 * [Geno Reader & Gene Tester](https://github.com/kitnjinx/MoDogs-Public/wiki/Geno-Reader-&-Gene-Tester)
 
 Dogs
-* Dog Masterlist
-* Breeding & Genetics
+* [Dog Masterlist](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Masterlist)
+* [Breeding & Genetics](https://github.com/kitnjinx/MoDogs-Public/wiki/Breeding-&-Genetics)
 
 Miscellaneous
 * [Care Station Block](https://github.com/kitnjinx/MoDogs-Public/wiki/Care-Station-Block)
