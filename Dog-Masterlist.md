@@ -1,10 +1,7 @@
-# Table of Contents
-Feel free to Ctrl+F to search for a specific breed! Alternatively, you can scroll or open up the dropdown menu of contents.
-<details><summary>List of Dogs</summary>
+# Overview
+Welcome to the Dog Masterlist! Here you can find information on all the dog breeds in the mod!
 
-List starts here
-</details>
-
+Feel free to Ctrl+F to search for a specific breed, or you can simply scroll down the list.
 # Dogs
 <details><summary><h2>Airedale Terrier</h2></summary>
 
