@@ -2,20 +2,19 @@
 
 Items
 * [Dog Treats](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Treats)
-* Collars & Armor
-* Geno Reader & Gene Tester
+* [Collars & Armor](https://github.com/kitnjinx/MoDogs-Public/wiki/Collars-&-Armor)
+* [Geno Reader & Gene Tester](https://github.com/kitnjinx/MoDogs-Public/wiki/Geno-Reader-&-Gene-Tester)
 
 Dogs
 * Dog Masterlist
 * Breeding & Genetics
 
 Miscellaneous
-* Care Station Block
-* Shelter Worker Villager
+* [Care Station Block](https://github.com/kitnjinx/MoDogs-Public/wiki/Care-Station-Block)
+* [Shelter Worker Villager](https://github.com/kitnjinx/MoDogs-Public/wiki/Shelter-Worker)
 
-Other Mods
-* Patchouli
-* JEI
-* Others
+[Other Mods](https://github.com/kitnjinx/MoDogs-Public/wiki/Other-Mods)
+* [Patchouli](https://github.com/kitnjinx/MoDogs-Public/wiki/Patchouli)
+* [JEI](https://github.com/kitnjinx/MoDogs-Public/wiki/Just-Enough-Items-(JEI))
 
 Advancements
