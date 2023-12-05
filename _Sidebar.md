@@ -18,3 +18,5 @@ Miscellaneous
 * [JEI](https://github.com/kitnjinx/MoDogs-Public/wiki/Just-Enough-Items-(JEI))
 
 [Advancements](https://github.com/kitnjinx/MoDogs-Public/wiki/Advancements)
+
+[Mod Support & Future](https://github.com/kitnjinx/MoDogs-Public/wiki/Future-Versions-&-Support)
