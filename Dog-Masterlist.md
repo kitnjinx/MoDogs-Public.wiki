@@ -1,10 +1,13 @@
 # Overview
-Welcome to the Dog Masterlist! Here you can find information on all the dog breeds in the mod!
+Welcome to the Dog Masterlist! Here you can find information on all the dog breeds in the mod, as well as some generic information about all of the dogs!
+
+The most notable thing you may need to know is to watch out for wily pups! Even when sitting, they love to scoot after their parent instead of staying still, so be careful they don't wander off!
 
 Feel free to Ctrl+F to search for a specific breed, or you can simply scroll down the list.
 # Dogs
 <details><summary><h2>Airedale Terrier</h2></summary>
 
+![airedale_terrier](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/c73e48be-77b2-4c3c-bdf6-8474ce25a3c7)
 ### Basics
 Standing just under a block tall, these sturdy dogs come in three different coats.
 
@@ -16,6 +19,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>Alaskan Malamute</h2></summary>
 
+![alaskan_malamute](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/09deb753-7271-4246-ae81-7ef37d440e10)
 ### Basics
 Standing at roughly a block tall, these thick-coated dogs come in six different coats.
 
@@ -33,6 +37,7 @@ Some dogs have a trait that dilutes black fur to silver. This trait will only sh
 </details>
 <details><summary><h2>American Foxhound</h2></summary>
 
+![american_foxhound](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/840fe0ba-356a-451d-9c3c-8890b6750639)
 ### Basics
 Standing just under a block tall, these loyal dogs come in three different coats.
 
@@ -44,6 +49,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>Australian Shepherd</h2></summary>
 
+![australian_shepherd](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/7ce05338-a156-46b6-9cb1-db7b0187be36)
 ### Basics
 Standing just under a block tall, these steady dogs come in four different coats.
 
@@ -57,6 +63,7 @@ Understanding of merle is limited, but from our understanding dogs will either b
 </details>
 <details><summary><h2>Basenji</h2></summary>
 
+![basenji](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/8570f013-ae22-4f07-bc24-a353f7cd6a3f)
 ### Basics
 Standing over half a block tall, these sharp-eyed dogs come in three coats.
 
@@ -75,6 +82,7 @@ Breakdown:
 </details>
 <details><summary><h2>Beagle</h2></summary>
 
+![beagle](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/d0310c1b-e126-4449-91d6-b15260e173f4)
 ### Basics
 Standing at just over half a block tall, these sharp-nosed dogs come in three coats.
 
@@ -88,6 +96,7 @@ Some dogs have a trait that makes the fur of their ears a darker color. This tra
 </details>
 <details><summary><h2>Bernese Mountain Dog</h2></summary>
 
+![bernese_mount_dog](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/8a90e0fe-4fb9-4c93-870d-c01da49027f2)
 ### Basics
 Standing just over a block tall, these steady dogs come in two coats.
 
@@ -99,6 +108,7 @@ The B Locus has two potential alleles, the dominant 'B' and the recessive 'b'. T
 </details>
 <details><summary><h2>Bloodhound</h2></summary>
 
+![bloodhound](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/8029cb65-e05b-4391-a02b-4fa211fa984a)
 ### Basics
 Standing barely over a block tall, these sharp-nosed dogs come in three coats.
 
@@ -117,6 +127,7 @@ Breakdown:
 </details>
 <details><summary><h2>Border Collie</h2></summary>
 
+![border_collie](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/9a66d0c3-fa32-408b-a8d9-6561fadf5f03)
 ### Basics
 Standing just under a block tall, these nimble dogs come in six coats.
 
@@ -132,6 +143,7 @@ Understanding of merle is limited, but from our understanding dogs will either b
 </details>
 <details><summary><h2>Boston Terrier</h2></summary>
 
+![boston_terrier](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/265c563d-8b0e-43dd-8eaf-c72745ed732e)
 ### Basics
 Standing barely over a half block tall, these compact dogs come in two coats.
 
@@ -143,6 +155,7 @@ The B Locus has two potential alleles, the dominant 'B' and the recessive 'b'. T
 </details>
 <details><summary><h2>Boxer</h2></summary>
 
+![boxer](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/f4f559e1-b4b5-4237-bef3-bd50a7741444)
 ### Basics
 Standing barely under a block tall, these sturdy dogs come in four different coats.
 
@@ -156,6 +169,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>Bull Terrier</h2></summary>
 
+![bull_terrier](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/918dfce6-6679-4d33-b02a-5dabcb82ad61)
 ### Basics
 Standing at just under a block tall, these stocky dogs come in five different coats.
 
@@ -174,6 +188,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Bulldog</h2></summary>
 
+![bulldog](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/ff463757-1d7a-4cbb-a15e-0b4cbf2417f7)
 ### Basics
 Standing at just over half a block tall, these stocky dogs come in five coats.
 
@@ -187,6 +202,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Cardigan Corgi</h2></summary>
 
+![cardigan_corgi](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/0dba03d8-c388-4f4e-be72-6b6e38d1f4f1)
 ### Basics
 At only around half a black tall, these small dogs come in four different coats.
 
@@ -200,6 +216,7 @@ Understanding of merle is limited, but from our understanding dogs will either b
 </details>
 <details><summary><h2>Cavalier King Charles Spaniel</h2></summary>
 
+![cav_kc_spaniel](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/55ab884c-ff03-4717-ba99-8162afcf8c75)
 ### Basics
 At only around half a black tall, these regal dogs come in four different coats.
 
@@ -213,6 +230,7 @@ Understanding of white in this breed is limited, but from our understanding dogs
 </details>
 <details><summary><h2>Cocker Spaniel</h2></summary>
 
+![cocker_spaniel](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/43467b15-8b98-4616-a390-152b1539e421)
 ### Basics
 Standing at just over half a block tall, these hardy little dogs come in five different coats.
 
@@ -228,6 +246,7 @@ Some dogs have a trait that makes their red fur darker than normal, turning it t
 </details>
 <details><summary><h2>Collie</h2></summary>
 
+![collie](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/8a8c0502-60d2-45f5-8245-16eea526fb44)
 ### Basics
 Standing at roughly a block tall, these steadfast dogs come in four different coats.
 
@@ -241,6 +260,7 @@ Understanding of merle is limited, but from our understanding dogs will either b
 </details>
 <details><summary><h2>Dachshund</h2></summary>
 
+![dachshund](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/7894df69-9d85-441d-a1d7-fa6e99c411bd)
 ### Basics
 At less than half a block tall, these speedy little dogs come in six different coats.
 
@@ -256,6 +276,7 @@ The C Locus has two potential alleles, the dominant 'C' and the recessive 'c'. T
 </details>
 <details><summary><h2>Dalmatian</h2></summary>
 
+![dalmatian](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/22b1d860-fb75-4bcb-a6e8-7f07a0cb2eb1)
 ### Basics
 Standing just under a block tall, these fierce and loyal dogs come in four different spot patterns.
 
@@ -267,6 +288,7 @@ The B Locus has two potential alleles, the dominant 'B' and the recessive 'b'. T
 </details>
 <details><summary><h2>Doberman</h2></summary>
 
+![doberman](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/9cb68204-541b-413d-b1f8-28c72077ad67)
 ### Basics
 Standing just over a block tall, these loyal dogs come in five different coats.
 
@@ -280,6 +302,7 @@ The D Locus has two potential alleles, the dominant 'D' and the recessive 'd'. T
 </details>
 <details><summary><h2>German Shepherd</h2></summary>
 
+![german_shepherd](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/ba340f22-5020-4d8c-84bf-02b4679da27b)
 ### Basics
 Standing at roughly a block tall, these valiant dogs come in four different coats.
 
@@ -293,6 +316,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>German Spitz</h2></summary>
 
+![german_spitz](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/8297eb11-2fc8-4b86-ad51-1d456e9c3f5e)
 ### Basics
 Standing at just over half a block tall, these loyal dogs come in four different coats.
 
@@ -308,6 +332,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Golden Retriever</h2></summary>
 
+![golden_retriever](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/c4d0ad38-9bb9-4174-935e-fa99fd381b52)
 ### Basics
 Standing at just under a block tall, these sturdy dogs come in three coats.
 
@@ -319,6 +344,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>Great Dane</h2></summary>
 
+![great_dane](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/78be0142-f0b5-405a-a3d1-38f17e9865cf)
 ### Basics
 Standing at over a black tall, these proud dogs come in three different coats.
 
@@ -332,6 +358,7 @@ The D Locus has two potential alleles, the dominant 'D' and the recessive 'd'. T
 </details>
 <details><summary><h2>Greyhound</h2></summary>
 
+![greyhound](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/75ec515e-d372-4939-a912-a185e6ddabf5)
 ### Basics
 Standing at over a block tall, these speedy dogs come in seven different coats.
 
@@ -347,6 +374,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Husky</h2></summary>
 
+![husky](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/880718e5-934b-49da-a02b-80089d9ef4c8)
 ### Basics
 Standing just under a block tall, these snow-loving dogs come in five different coats.
 
@@ -362,6 +390,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Irish Setter</h2></summary>
 
+![irish_setter](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/c3b79caa-58e6-4633-a321-93744ee931c2)
 ### Basics
 Standing just over a block tall, these graceful dogs come in three different coats.
 
@@ -373,6 +402,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>Italian Greyhound</h2></summary>
 
+![italian_greyhound](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/1245fdb9-bede-482b-9b75-084e373595d3)
 ### Basics
 Standing at just over half a block tall, these speedy dogs come in six different coats.
 
@@ -388,6 +418,7 @@ Understanding of white in this breed is limited, but from our understanding dogs
 </details>
 <details><summary><h2>Labrador Retriever</h2></summary>
 
+![lab_retriever](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/a80e46a4-2a1d-4f2c-9f5b-20a2803d9e42)
 ### Basics
 Standing at just under a block tall, these steadfast dogs come in three coats.
 
@@ -401,6 +432,7 @@ The E Locus has two potential alleles, the dominant 'E' and the recessive 'e'. T
 </details>
 <details><summary><h2>Mastiff</h2></summary>
 
+![mastiff](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/cd91592e-9e09-425d-8883-966c2e8ae266)
 ### Basics
 Standing at over a black tall, these massive dogs come in two coats.
 
@@ -412,6 +444,7 @@ The S Locus has two potential alleles, the dominant 'S' and recessive 's' allele
 </details>
 <details><summary><h2>Miniature Bull Terrier</h2></summary>
 
+![mini_bull_terrier](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/f0d9322a-ac17-4724-89db-b4fba8cc0570)
 ### Basics
 Standing at roughly half a block tall, these stocky dogs come in five different coats.
 
@@ -425,6 +458,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Miniature Pinscher</h2></summary>
 
+![mini_pinscher](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/a3faccf3-a06f-449a-b872-ed2cf6dc707f)
 ### Basics
 Standing at roughly half a block tall, these hard-working dogs come in three different coats.
 
@@ -438,6 +472,7 @@ The D Locus has two potential alleles, the dominant 'D' and the recessive 'd'. T
 </details>
 <details><summary><h2>Miniature Schnauzer</h2></summary>
 
+![mini_schnauzer](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/2846e24d-80fe-4257-9d66-9ec73cd47dab)
 ### Basics
 Standing at roughly half a block tall, these hard-working dogs come in three different coats.
 
@@ -449,6 +484,7 @@ The D Locus has two potential alleles, the incompletely dominant 'D' and 'd'. Th
 </details>
 <details><summary><h2>Mudi</h2></summary>
 
+![mudi](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/a35be4bb-e67b-41fc-bdc2-c0e5916e74c1)
 ### Basics
 Standing at roughly three quarters of a block tall, these intelligent dogs come in five coats.
 
@@ -464,6 +500,7 @@ Understanding of merle is limited, but from our understanding dogs will either b
 </details>
 <details><summary><h2>Norwegian Elkhound</h2></summary>
 
+![norwegian_elkhound](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/20db70ef-4755-4cb5-9540-28b54501ab12)
 ### Basics
 Standing just under a block tall, these intelligent dogs come in five coats.
 
@@ -475,6 +512,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>Pembroke Corgi</h2></summary>
 
+![pembroke_corgi](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/8c2407ed-2da3-4484-8892-b19e202eb21e)
 ### Basics
 Standing at roughly half a block tall, these small dogs are surprisingly sturdy and come in four different coats.
 
@@ -493,6 +531,7 @@ Breakdown:
 </details>
 <details><summary><h2>Pit Bull</h2></summary>
 
+![pit_bull](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/4b083f62-ec57-4340-a742-29be5aef22f7)
 ### Basics
 Standing just under a block tall, these fierce dogs come in seven different coats.
 
@@ -508,6 +547,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Poodle</h2></summary>
 
+![poodle](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/62457640-5400-49b2-b225-887c113e63de)
 ### Basics
 Standing at roughly three quarters of a block tall, these graceful dogs come in five different coats.
 
@@ -523,6 +563,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Pug</h2></summary>
 
+![pug](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/6fb3dae9-e163-417d-83f1-f14553c3b4a4)
 ### Basics
 Standing at only about half a block tall, these loving dog come in two different coats.
 
@@ -534,6 +575,7 @@ The B Locus has two potential alleles, the dominant 'B' and the recessive 'b'. T
 </details>
 <details><summary><h2>Redbone Coonhound</h2></summary>
 
+![redbone_coonhound](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/a0072f98-581a-4bf9-a28e-6a3b60108bb0)
 ### Basics
 Standing at roughly a block tall, these loyal dogs come in three different coats.
 
@@ -545,6 +587,7 @@ The S Locus has two potential alleles, the incompletely dominant 'S' and 's' all
 </details>
 <details><summary><h2>Rottweiler</h2></summary>
 
+![rottweiler](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/8ca96166-41c8-4fd0-8591-f6d85db7d387)
 ### Basics
 Standing at roughly a block tall, these sturdy dogs come in three different coats.
 
@@ -558,6 +601,7 @@ Some dogs have a trait that darkens rust fur to mahogany. This trait will only s
 </details>
 <details><summary><h2>Russell Terrier</h2></summary>
 
+![russell_terrier](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/a5a5e0b9-2566-4c30-9eb3-832adccf15fe)
 ### Basics
 These small dogs are only about half a block tall, but make up for it with their fierce nature. They come in six different coats.
 
@@ -573,6 +617,7 @@ The I Locus has two potential alleles, the incompletely dominant 'I' and 'i' all
 </details>
 <details><summary><h2>Saint Bernard</h2></summary>
 
+![saint_bernard](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/aa965c7b-3500-4ae8-8df3-5765f2f019e4)
 ### Basics
 Standing at over a block tall, these large dogs come in five different coats.
 
@@ -596,6 +641,7 @@ On golden dogs, the 'S' allele appears completely dominant and creates brighter,
 </details>
 <details><summary><h2>Schnauzer</h2></summary>
 
+![schnauzer](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/fba628e7-87f1-41cb-845e-4cfbb8a1c469)
 ### Basics
 Standing at roughly three quarters of a block tall, these hard-working dogs come in two different coats.
 
@@ -607,6 +653,7 @@ The D Locus has two potential alleles, the dominant 'D' and the recessive 'd'. T
 </details>
 <details><summary><h2>Scottish Terrier</h2></summary>
 
+![scottish_terrier](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/a493aebd-c32c-465e-b315-6a57d8714e3c)
 ### Basics
 Standing under half a block tall, these sturdy dogs come in two coats.
 
@@ -618,6 +665,7 @@ The D Locus has two potential alleles, the dominant 'D' and the recessive 'd'. T
 </details>
 <details><summary><h2>Shetland Sheepdog</h2></summary>
 
+![shetland_sheepdog](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/4f356e0c-4b87-42f2-a032-0768394920ee)
 ### Basics
 Standing at just over half a block tall, these swift dogs come in six different coats.
 
@@ -633,6 +681,7 @@ Understanding of merle is limited, but from our understanding dogs will either b
 </details>
 <details><summary><h2>Shiba Inu</h2></summary>
 
+![shiba_inu](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/7409b9cc-3827-4baf-9aed-730ab30df740)
 ### Basics
 Standing at just over half a block tall, these feisty dogs come in four different coats.
 
@@ -646,6 +695,7 @@ The D Locus has two potential alleles, the dominant 'D' and the recessive 'd'. T
 </details>
 <details><summary><h2>Toy Poodle</h2></summary>
 
+![toy_poodle](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/9175b3c2-cab1-416d-a42f-cf19c570279d)
 ### Basics
 At less than half a block tall, these graceful dogs come in five different coats.
 
@@ -661,6 +711,7 @@ The W Locus has two potential alleles, the dominant 'W' and recessive 'w'. The '
 </details>
 <details><summary><h2>Treeing Walker Coonhound</h2></summary>
 
+![tree_walk_hound](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/89c9fc0e-aade-46cc-a553-6261d95acb47)
 ### Basics
 Standing at roughly a block tall, these sharp-nosed dogs come in two different coats.
 
@@ -672,6 +723,7 @@ The B Locus has two potential alleles, the dominant 'B' and the recessive 'b'. T
 </details>
 <details><summary><h2>Whippet</h2></summary>
 
+![whippet](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/ec56d83b-d6d1-4497-8a7c-a574fe30ad68)
 ### Basics
 Standing just under a block tall, these speedy dogs come in seven different coats.
 
