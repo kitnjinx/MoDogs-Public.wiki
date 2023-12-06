@@ -21,6 +21,8 @@ Additionally, much like with 1.19, there are already some tentative plans to exp
 * Varying Sizes in Dogs (extremely tentative)
 ## Beyond 1.20
 As no version beyond 1.20 has been released for vanilla Minecraft (and there's quite a bit that kitnjinx hopes to do before that point!), there are no solid plans for Mo'Dogs beyond version 1.20 of Minecraft.
+## Fabric
+At current, there are no plans to create a Fabric version of the mod. It is possible that a version will eventually be made, however at current the focus will be on the Forge version of Mo'Dogs.
 
 Despite this, the hope is to continue porting Mo'Dogs forward if and when that point comes. However, any further information will be on hold until further notice while focus is put on where the mod (and Minecraft) currently are!
 # Mod Development/Roadmap
