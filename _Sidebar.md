@@ -4,6 +4,7 @@ Items
 * [Dog Treats](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Treats)
 * [Collars & Armor](https://github.com/kitnjinx/MoDogs-Public/wiki/Collars-&-Armor)
 * [Geno Reader & Gene Tester](https://github.com/kitnjinx/MoDogs-Public/wiki/Geno-Reader-&-Gene-Tester)
+* [Name Tags](https://github.com/kitnjinx/MoDogs-Public/wiki/Name-Tags)
 
 Dogs
 * [Dog Masterlist](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Masterlist)
