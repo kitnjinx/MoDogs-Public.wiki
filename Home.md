@@ -16,5 +16,3 @@ While playing with the [Patchouli](https://www.curseforge.com/minecraft/mc-mods/
 These are the Dogopedia, which includes information on the basics of the mod as well as how to tame dogs and where the different breeds spawn, and the Breeder's Guide, which includes information on the genetics found within the game.
 
 All of this information is also available on the wiki, however Patchouli offers the information at your fingertips in-game as long as it's installed.
-
-![Mo'Dogs Banner](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/d5fbe6ca-7ccc-4739-9e71-9addb1526447)
