@@ -7,11 +7,11 @@ Mo'Dogs on 1.18.2 is still **actively supported**. Please see above on reaching 
 Mo'Dogs on these versions is still **actively supported**. Please see above on reaching out with any encountered issues!
 ## 1.19.3
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
+## 1.19.4: Version 1.0+
+Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 # Future Plans
-## 1.19.4
-First off will, quite obviously, be porting Mo'Dogs forward! There are already plans to port Mo'Dogs, as it currently is, into 1.19.4. Stay tuned!
-
-Secondly, Mo'Dogs will be seeing certain features expand after it's ported. The planned features are:
+## 1.19.4: Version 2.0
+At current, Mo'Dogs will be seeing certain features expand. The planned features are:
 * Dog Shelters in Villages (Hopefully)
 * Improved Variation in Dogs
 * Expanded Advancements (Hopefully)
