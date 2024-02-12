@@ -32,4 +32,4 @@ Despite this, the hope is to continue porting Mo'Dogs forward if and when that p
 # Mod Development/Roadmap
 Curious about what might be going on with Mo'Dogs? Here's a roadmap from behind the scenes, taken from kitnjinx's Trello board for the project!
 
-_Screenshot incoming_
+![A list titled "Updates" with various features coming to Mo'Dogs 2.0](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/5556c7af-68aa-4c20-b770-080a68ba5930)
