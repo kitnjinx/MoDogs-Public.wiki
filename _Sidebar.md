@@ -4,13 +4,15 @@ Items
 * [Dog Treats](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Treats)
 * [Collars & Armor](https://github.com/kitnjinx/MoDogs-Public/wiki/Collars-&-Armor)
 * [Geno Reader & Gene Tester](https://github.com/kitnjinx/MoDogs-Public/wiki/Geno-Reader-&-Gene-Tester)
+* [Geno Printer & Paper Strips](https://github.com/kitnjinx/MoDogs-Public/wiki/Geno-Printer-&-Paper-Strips)
 * [Name Tags](https://github.com/kitnjinx/MoDogs-Public/wiki/Name-Tags)
 
 Dogs
 * [Dog Masterlist](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Masterlist)
 * [Breeding & Genetics](https://github.com/kitnjinx/MoDogs-Public/wiki/Breeding-&-Genetics)
 
-Miscellaneous
+Village-related
+* [Dog Shelter](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Shelter)
 * [Care Station Block](https://github.com/kitnjinx/MoDogs-Public/wiki/Care-Station-Block)
 * [Shelter Worker Villager](https://github.com/kitnjinx/MoDogs-Public/wiki/Shelter-Worker)
 
