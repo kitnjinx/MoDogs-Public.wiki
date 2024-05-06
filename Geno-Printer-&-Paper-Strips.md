@@ -2,9 +2,11 @@
 While it's possible to use a book and quill to keep track of your dog's genetics, the Geno Printer offers a simple way to collect a permanent version of a dog's genetics using a Geno Reader and Paper Strip.
 # Crafting
 Paper Strip:
+
 ![paper_strip](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/aec60765-b67a-44c8-89af-053351d50f59)
 
 Geno Printer:
+
 ![geno_printer](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/5ffdf512-9fa9-4b62-88af-20c52ac497c9)
 
 # Using the Geno Printer
