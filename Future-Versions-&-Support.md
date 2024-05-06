@@ -7,30 +7,34 @@ Mo'Dogs on 1.18.2 is still **actively supported**. Please see above on reaching 
 Mo'Dogs on these versions is still **actively supported**. Please see above on reaching out with any encountered issues!
 ## 1.19.3
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
-## 1.19.4: Version 1.0+
+## 1.19.4: Version 1.x
+Mo'Dogs on this version **are not supported**. If you encounter issues, please consider upgrading to a newer version of the mod or moving to a supported branch on another version of Minecraft.
+## 1.19.2: Version 2.0+
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 # Future Plans
-## 1.19.4: Version 2.0
-At current, Mo'Dogs will be seeing certain features expand. The planned features are:
-* Dog Shelters in Villages (Hopefully)
-* Improved Variation in Dogs
-* The Ability to "save" Geno Reader Results (may include a new block to do so, plans tentative)
-## 1.20.x
-While it's still in the distant future and won't come until after all new features are implemented into a 1.19 version of Mo'Dogs, there are plans to eventually port Mo'Dogs into 1.20!
-
-Additionally, much like with 1.19, there are already some tentative plans to expand upon the mod in 1.20. _Please note that these are subject to change!_ At current, the features being considered are:
+## Porting to 1.20.x
+The most immediate plans for Mo'Dogs are to port the current version of the mod forward, and will be the next focus of the mod. At current, Minecraft is on 1.20.6 and the hope is to catch up to this point.
+## 1.20.6: Version 3.0
+Once Mo'Dogs has been caught up to the current version of Minecraft, the hope is to continue to expand the mod with new enhancements and features! These are the current, tentative plans. _Please note that this list is subject to change for many reason! Nothing here is guaranteed._
+At current, the features being considered are:
 * More Variation in Dogs (new coats)
-* Litter Sizes (extremely tentative)
-* Varying Sizes in Dogs (extremely tentative)
+* Litter Sizes
+* Varying Sizes in Dogs
+* (Tentatively!) New Dog Breeds
+* (Tentatively!) Ability to Dye Certain Dogs
 ## Beyond 1.20
-As no version beyond 1.20 has been released for vanilla Minecraft (and there's quite a bit that kitnjinx hopes to do before that point!), there are no solid plans for Mo'Dogs beyond what is detailed above.
-Some potential ideas for future versions, however, do include:
-* Additional Dog Breeds
-* Potential to dye certain dogs
+As no version beyond 1.20 has been released for vanilla Minecraft (and there's quite a bit that kitnjinx hopes to do before that point!), there are no solid plans for Mo'Dogs beyond what is detailed above. However, at current, the plan is to continue porting the mod forward.
 ## Fabric
 At current, there are no plans to create a Fabric version of the mod. It is possible that a version will eventually be made, however at current the focus will be on the Forge version of Mo'Dogs.
 
 Despite this, the hope is to continue porting Mo'Dogs forward if and when that point comes. However, any further information will be on hold until further notice while focus is put on where the mod (and Minecraft) currently are!
 # Mod Development/Roadmap
 Curious about what might be going on with Mo'Dogs? Here's a roadmap from behind the scenes, taken from kitnjinx's Trello board for the project!
-![Two lists. The one on the right labeled '2.0 - V2 Release' with proof-checking objectives. The one on the right is labeled 'Updates' and is half-completed, with other coming updates still in the works.](https://github.com/kitnjinx/MoDogs-Public/assets/141785386/708b6541-6581-4c12-be36-ec5f6237fae0)
+_Coming Soon_
+# Potential Plans
+**This section is highly tentative and subject to change. Nothing stated here should be taken as a guarantee that anything will happen, and it's basically just a collection of _potential_ ideas for the future.**
+## Mo'Dogs 1.12.2
+A 1.12.2 version has been considered. At this time, much like with Fabric, there are no solid plans for this to happen. However, it definitely isn't a solid 'no'.
+What would it mean for Mo'Dogs to be back-ported to 1.12.2 however? Likely, this version would have similar features to Mo'Dogs 1.18.2, and therefore lack any features introduced after that. Other than that, nothing solid has been planned out as, again, there's no guarantee this version will ever be made due to coding complications.
+## Mo'Dogs+
+A Mo'Dogs+ would essentially be an expanded version of Mo'Dogs, and would aim to include things such as crossbreeding. It would remain a separate version of the mod for those who may prefer not to crossbreed, or just not deal with the complications of it. Other than that, nothing has been planned for what would be in this version of the mod.
