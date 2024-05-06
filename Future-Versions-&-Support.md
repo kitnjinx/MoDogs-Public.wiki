@@ -1,5 +1,5 @@
 # Mod Status: Active
-Even with the release of Mo'Dogs 1.0, the mod is still being actively worked on and supported by kitnjinx. If you find a bug, please report it via [Github's Issues](https://github.com/kitnjinx/MoDogs-Public/issues) tab.
+Even with the release of Mo'Dogs 2.0, the mod is still being actively worked on and supported by kitnjinx. If you find a bug, please report it via [Github's Issues](https://github.com/kitnjinx/MoDogs-Public/issues) tab.
 # Mod Support
 ## 1.18.2
 Mo'Dogs on 1.18.2 is still **actively supported**. Please see above on reaching out with any encountered issues!
