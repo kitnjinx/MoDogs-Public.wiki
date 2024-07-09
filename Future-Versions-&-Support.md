@@ -8,11 +8,15 @@ Mo'Dogs on these versions is still **actively supported**. Please see above on r
 ## 1.19.3
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 ## 1.19.4: Version 1.x
-Mo'Dogs on this version **are not supported**. If you encounter issues, please consider upgrading to a newer version of the mod or moving to a supported branch on another version of Minecraft.
+Mo'Dogs on this version **is not supported**. If you encounter issues, please consider upgrading to a newer version of the mod or moving to a supported branch on another version of Minecraft.
 ## 1.19.2: Version 2.0+
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
+## 1.20
+Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues! (Note: For this version and due to extenuating circumstances, support/compatability with Patchouli was removed, making it impossible to access the Dogopedia and Breeding Guide within Minecraft itself.)
+## 1.20.1
+Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 # Future Plans
-## Porting to 1.20.x
+## Porting to 1.20.2+
 The most immediate plans for Mo'Dogs are to port the current version of the mod forward, and will be the next focus of the mod. At current, Minecraft is on 1.20.6 and the hope is to catch up to this point.
 ## 1.20.6: Version 3.0
 Once Mo'Dogs has been caught up to the current version of Minecraft, the hope is to continue to expand the mod with new enhancements and features! These are the current, tentative plans. _Please note that this list is subject to change for many reason! Nothing here is guaranteed._
