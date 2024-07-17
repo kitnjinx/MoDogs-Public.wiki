@@ -15,19 +15,23 @@ Mo'Dogs on this version is still **actively supported**. Please see above on rea
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues! (Note: For this version and due to extenuating circumstances, support/compatability with Patchouli was removed, making it impossible to access the Dogopedia and Breeding Guide within Minecraft itself.)
 ## 1.20.1
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
+## 1.20.2
+Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
+## 1.20.4
+Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 # Future Plans
-## Porting to 1.20.2+
-The most immediate plans for Mo'Dogs are to port the current version of the mod forward, and will be the next focus of the mod. At current, Minecraft is on 1.20.6 and the hope is to catch up to this point.
-## 1.20.6: Version 3.0
-Once Mo'Dogs has been caught up to the current version of Minecraft, the hope is to continue to expand the mod with new enhancements and features! These are the current, tentative plans. _Please note that this list is subject to change for many reason! Nothing here is guaranteed._
+## 1.20.6: Versions 2 & 3.0
+Currently, the goal is to finish porting and updating Mo'Dogs 2.0 to Minecraft 1.20.6. After this, the goal is to continue to expand the mod with new enhancements and features! These are the current, tentative plans. _Please note that this list is subject to change for many reason! Nothing here is guaranteed._
 At current, the features being considered are:
 * More Variation in Dogs (new coats)
 * Litter Sizes
 * Varying Sizes in Dogs
-* (Tentatively!) New Dog Breeds
-* (Tentatively!) Ability to Dye Certain Dogs
-## Beyond 1.20
-As no version beyond 1.20 has been released for vanilla Minecraft (and there's quite a bit that kitnjinx hopes to do before that point!), there are no solid plans for Mo'Dogs beyond what is detailed above. However, at current, the plan is to continue porting the mod forward.
+## 1.21 and Beyond
+With the release of 1.21, there also comes an extension of porting! Alongside this, some updates have been planned to occur once porting and catching up to the current version are complete. This is the current, tentative list.. _Please note that this list is subject to change for many reasons! Nothing here is guaranteed.
+At current, the features being considered are:
+* New Dog Breeds
+* Ability to Dye Certain Dogs
+* (Tentatively!) Full Armor for the dogs (will not replace the current collar system, but rather add on to it)
 ## Fabric
 At current, there are no plans to create a Fabric version of the mod. It is possible that a version will eventually be made, however at current the focus will be on the Forge version of Mo'Dogs.
 
