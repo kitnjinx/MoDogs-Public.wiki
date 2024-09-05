@@ -1,5 +1,5 @@
 # Overview
-Welcome to the Dog Masterlist! Here you can find information on all the dog breeds in the mod, as well as some generic information about all of the dogs!
+Welcome to the Dog Masterlist for Mo'Dogs 1.18.2! Here you can find information on all the dog breeds in the mod, as well as some generic information about all of the dogs!
 
 The most notable thing you may need to know is to watch out for wily pups! Even when sitting, they love to scoot after their parent instead of staying still, so be careful they don't wander off!
 
