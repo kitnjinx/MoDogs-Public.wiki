@@ -8,7 +8,8 @@ Items
 * [Name Tags](https://github.com/kitnjinx/MoDogs-Public/wiki/Name-Tags)
 
 Dogs
-* [Dog Masterlist](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Masterlist)
+* [Dog Masterlist](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Masterlist-(1.19-&-Up))
+  * [Dog Masterlist (1.18.2)](https://github.com/kitnjinx/MoDogs-Public/wiki/Dog-Masterlist-(1.18.2))
 * [Breeding & Genetics](https://github.com/kitnjinx/MoDogs-Public/wiki/Breeding-&-Genetics)
 
 Village-related
