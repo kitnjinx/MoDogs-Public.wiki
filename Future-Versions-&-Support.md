@@ -9,23 +9,26 @@ Mo'Dogs on these versions is still **actively supported**. Please see above on r
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 ## 1.19.4: Version 1.x
 Mo'Dogs on this version **is not supported**. If you encounter issues, please consider upgrading to a newer version of the mod or moving to a supported branch on another version of Minecraft.
-## 1.19.2: Version 2.0+
+## 1.19.4: Version 2.0+
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 ## 1.20
-Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues! (Note: For this version and due to extenuating circumstances, support/compatability with Patchouli was removed, making it impossible to access the Dogopedia and Breeding Guide within Minecraft itself.)
+Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues! (Note: For this version and due to extenuating circumstances, support/compatibility with Patchouli was removed, making it impossible to access the Dogopedia and Breeding Guide within Minecraft itself.)
 ## 1.20.1
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 ## 1.20.2
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
 ## 1.20.4
 Mo'Dogs on this version is still **actively supported**. Please see above on reaching out with any encountered issues!
+## 1.20.6: Version 2
+Mo'Dogs on this version is still **actively supported**, however has been switched to NeoForge instead of Forge. Please see above on reaching out with any encountered issues!
 # Future Plans
-## 1.20.6: Versions 2 & 3.0
-Currently, the goal is to finish porting and updating Mo'Dogs 2.0 to Minecraft 1.20.6. After this, the goal is to continue to expand the mod with new enhancements and features! These are the current, tentative plans. _Please note that this list is subject to change for many reason! Nothing here is guaranteed._
+## 1.20.6: Version 3.0
+Currently, the goal is to continue to expand the mod with new enhancements and features! These are the current, tentative plans. _Please note that this list is subject to change for many reason! Nothing here is guaranteed._
 At current, the features being considered are:
 * More Variation in Dogs (new coats)
 * Litter Sizes
 * Varying Sizes in Dogs
+* Tent, pending Code: More Advancements & Dog Shelter Enhancements
 ## 1.21 and Beyond
 With the release of 1.21, there also comes an extension of porting! Alongside this, some updates have been planned to occur once porting and catching up to the current version are complete. This is the current, tentative list.. _Please note that this list is subject to change for many reasons! Nothing here is guaranteed.
 At current, the features being considered are:
