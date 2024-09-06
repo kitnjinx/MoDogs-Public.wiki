@@ -25,7 +25,7 @@ Mo'Dogs on this version is still **actively supported**, however has been switch
 ## 1.20.6: Version 3.0
 Currently, the goal is to continue to expand the mod with new enhancements and features! These are the current, tentative plans. _Please note that this list is subject to change for many reason! Nothing here is guaranteed._
 At current, the features being considered are:
-* More Variation in Dogs (new coats)
+* An Entire Genetics Overhaul & More Variation in Dogs (new coats)
 * Litter Sizes
 * Varying Sizes in Dogs
 * Tent, pending Code: More Advancements & Dog Shelter Enhancements
